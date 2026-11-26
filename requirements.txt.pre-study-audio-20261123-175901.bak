@@ -1,0 +1,10 @@
+streamlit
+pymupdf
+pytesseract
+Pillow
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+tabulate
+requests
